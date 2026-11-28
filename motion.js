@@ -7,7 +7,7 @@ if (!reducedMotion.matches && "IntersectionObserver" in window) {
     }
   }, { threshold: 0.05 });
   document.documentElement.classList.add("motion-enabled");
-  document.querySelectorAll(".section-heading, .about-copy, .skill-group, .timeline-item, .project-feature, .achievement-card").forEach((element) => {
+  document.querySelectorAll(".section-heading, .about-copy, .skill-group, .timeline-item, .backend-project, .education-entry, .achievement-card").forEach((element) => {
     if (element.getBoundingClientRect().top >= innerHeight) element.classList.add("reveal-pending");
     observer.observe(element);
   });

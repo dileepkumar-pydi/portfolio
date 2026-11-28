@@ -43,7 +43,7 @@
       name="twitter:image:alt"
       content="Pydi Dileep Kumar — Java Backend Engineer">
     <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="styles.css?v=7">
+    <link rel="stylesheet" href="styles.css?v=8">
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -62,7 +62,7 @@
       }
     </script>
     <script src="app.js?v=7" defer></script>
-    <script src="motion.js?v=7" defer></script>
+    <script src="motion.js?v=8" defer></script>
   </head>
   <body class="portfolio-page">
     <a class="skip-link" href="#main">Skip to content</a>
@@ -286,6 +286,46 @@
             </div>
             <div class="skill-group">
               <h3>Tools &amp; Testing</h3>
+              <h4 class="tool-label">Editors &amp; IDEs</h4>
+              <div class="technology-row editor-tools">
+                <div class="technology">
+                  <img
+                    src="./assets/icons/vscode.svg"
+                    width="48"
+                    height="48"
+                    alt=""
+                    loading="lazy">
+                  <span>VS Code</span>
+                </div>
+                <div class="technology">
+                  <img
+                    src="./assets/icons/eclipse.svg"
+                    width="48"
+                    height="48"
+                    alt=""
+                    loading="lazy">
+                  <span>Eclipse</span>
+                </div>
+                <div class="technology">
+                  <img
+                    src="./assets/icons/spring.svg"
+                    width="48"
+                    height="48"
+                    alt=""
+                    loading="lazy">
+                  <span>Spring Tool Suite</span>
+                </div>
+                <div class="technology">
+                  <img
+                    src="./assets/icons/intellij.svg"
+                    width="48"
+                    height="48"
+                    alt=""
+                    loading="lazy">
+                  <span>IntelliJ IDEA</span>
+                </div>
+              </div>
+              <h4 class="tool-label">Version control, build &amp; testing</h4>
               <div class="technology-row">
                 <div class="technology">
                   <img
@@ -295,6 +335,24 @@
                     alt=""
                     loading="lazy">
                   <span>Git</span>
+                </div>
+                <div class="technology">
+                  <img
+                    src="./assets/icons/github.svg"
+                    width="48"
+                    height="48"
+                    alt=""
+                    loading="lazy">
+                  <span>GitHub</span>
+                </div>
+                <div class="technology">
+                  <img
+                    src="./assets/icons/bitbucket.svg"
+                    width="48"
+                    height="48"
+                    alt=""
+                    loading="lazy">
+                  <span>Bitbucket</span>
                 </div>
                 <div class="technology">
                   <img
@@ -324,9 +382,7 @@
                   <span>Postman</span>
                 </div>
               </div>
-              <p class="skill-note">
-                GitHub · Bitbucket · Mockito · Swagger/OpenAPI
-              </p>
+              <p class="skill-note">Mockito · Swagger/OpenAPI</p>
             </div>
           </div>
         </section>
@@ -338,8 +394,8 @@
           <div class="section-heading">
             <h2 id="education-heading">Education</h2>
           </div>
-          <div class="timeline">
-            <article class="timeline-item">
+          <article class="education-entry">
+            <div>
               <p class="dates">
                 <time datetime="2019-08">Aug 2019</time>
                 –
@@ -349,9 +405,13 @@
               <p class="organization">
                 VNR Vignana Jyothi Institute of Arts and Sciences
               </p>
-              <p class="detail">Hyderabad · Grade: 9.04/10</p>
-            </article>
-          </div>
+              <p class="detail">Hyderabad</p>
+            </div>
+            <p class="education-grade">
+              <strong>9.04/10</strong>
+              <span>Grade</span>
+            </p>
+          </article>
         </section>
         <section
           class="section"
@@ -361,58 +421,82 @@
           <div class="section-heading">
             <h2 id="experience-heading">Experience</h2>
           </div>
-          <div class="timeline">
-            <article class="timeline-item">
-              <p class="dates">
-                <time datetime="2024-03">Mar 2024</time>
-                – Present
-              </p>
-              <h3>Software Engineer</h3>
-              <p class="organization">
-                OnoArk India Private Limited · Bengaluru
-              </p>
-              <ul>
-                <li>
-                  Built 100+ production REST APIs across 15+ microservices for
-                  lending, billing, payments and reporting.
-                </li>
-                <li>
-                  Designed the loan platform database schema and dynamic EMI
-                  engine, supporting 100+ loans/month.
-                </li>
-                <li>
-                  Integrated PhonePe, Razorpay, Axis Bank eNACH, Signzy and
-                  SignDesk; migrated platform authentication to JWT.
-                </li>
-                <li>
-                  Built Java Agent-based tracing and automated testing tools,
-                  plus AWS SQS/Lambda workflows that increased file upload
-                  capacity from 20 MB to 100 MB.
-                </li>
-              </ul>
-            </article>
-            <article class="timeline-item">
-              <p class="dates">
-                <time datetime="2023-07">Jul 2023</time>
-                –
-                <time datetime="2024-02">Feb 2024</time>
-              </p>
-              <h3>Software Engineer Intern</h3>
-              <p class="organization">
-                OnoArk India Private Limited · Bengaluru
-              </p>
-              <ul>
-                <li>
-                  Built a billing platform from scratch with 30+ REST APIs and
-                  automated subscription renewals for 300+ users.
-                </li>
-                <li>
-                  Developed expense management, sales reporting and
-                  communication modules supporting 200+ active users across 4
-                  teams.
-                </li>
-              </ul>
-            </article>
+          <div class="experience-history">
+            <div class="experience-company">
+              <h3>OnoArk India Private Limited</h3>
+              <p>Bengaluru, Karnataka</p>
+            </div>
+            <div class="timeline">
+              <article class="timeline-item">
+                <div class="role-heading">
+                  <h4>Software Engineer</h4>
+                  <p class="dates">
+                    <time datetime="2024-03">Mar 2024</time>
+                    – Present
+                  </p>
+                </div>
+                <p class="role-focus">
+                  Lending, payments &amp; developer tooling
+                </p>
+                <ul>
+                  <li>
+                    Designed and maintained
+                    <strong>100+ production REST APIs</strong>
+                    across
+                    <strong>15+ microservices</strong>
+                    for lending, billing, payments and reporting.
+                  </li>
+                  <li>
+                    Owned the loan platform database schema and dynamic EMI
+                    engine, supporting
+                    <strong>100+ loans/month</strong>
+                    .
+                  </li>
+                  <li>
+                    Integrated payment, banking, KYC and e-sign providers;
+                    migrated platform authentication to JWT.
+                  </li>
+                  <li>
+                    Built Java Agent-based tracing and automated testing tools;
+                    used SQS/Lambda workflows to raise file upload capacity from
+                    <strong>20 MB to 100 MB</strong>
+                    .
+                  </li>
+                </ul>
+                <p class="role-stack">
+                  Java 17 · Spring Boot · PostgreSQL · AWS SQS/Lambda
+                </p>
+              </article>
+              <article class="timeline-item">
+                <div class="role-heading">
+                  <h4>Software Engineer Intern</h4>
+                  <p class="dates">
+                    <time datetime="2023-07">Jul 2023</time>
+                    –
+                    <time datetime="2024-02">Feb 2024</time>
+                  </p>
+                </div>
+                <p class="role-focus">Billing &amp; business workflows</p>
+                <ul>
+                  <li>
+                    Built a billing platform from scratch with
+                    <strong>30+ REST APIs</strong>
+                    and automated subscription renewals for
+                    <strong>300+ users</strong>
+                    .
+                  </li>
+                  <li>
+                    Developed expense management, sales reporting and
+                    communication modules supporting
+                    <strong>200+ active users</strong>
+                    across
+                    <strong>4 teams</strong>
+                    .
+                  </li>
+                </ul>
+                <p class="role-stack">Java · Spring Boot · PostgreSQL</p>
+              </article>
+            </div>
           </div>
         </section>
         <section
@@ -422,26 +506,110 @@
         >
           <div class="section-heading">
             <h2 id="projects-heading">Projects</h2>
-          </div>
-          <article class="project-feature">
-            <p class="project-label">Personal open source</p>
-            <h3>tstudio-libraries</h3>
             <p>
-              Reusable Java utilities for backend development, published as
-              version 1.0.2 on Maven Central.
+              Backend systems I've built at work, and a Java library I publish
+              independently.
             </p>
-            <div class="project-links">
-              <a
-                class="button primary"
-                href="https://central.sonatype.com/artifact/ai.suvir/tstudio-libraries"
-              >
-                View on Maven Central
-              </a>
-              <a class="text-link" href="https://github.com/dileepkumar-pydi">
-                Explore my GitHub
-              </a>
-            </div>
-          </article>
+          </div>
+          <div class="project-list">
+            <p class="project-context">
+              Professional work at OnoArk India Private Limited · Source is
+              private
+            </p>
+            <article class="backend-project">
+              <div>
+                <p class="project-label">Loan lifecycle</p>
+                <h3>Lending &amp; Loan Management</h3>
+              </div>
+              <div>
+                <p>
+                  Designed the platform's database schema and a dynamic EMI
+                  engine for early, partial, late and excess payments, with
+                  automatic interest recalculation.
+                </p>
+                <p class="project-stack">
+                  Java · Python · Spring Boot · PostgreSQL · AWS SQS
+                </p>
+              </div>
+            </article>
+            <article class="backend-project">
+              <div>
+                <p class="project-label">Payments &amp; security</p>
+                <h3>Payment Gateway &amp; Banking Integrations</h3>
+              </div>
+              <div>
+                <p>
+                  Integrated payment, banking, KYC and e-sign workflows.
+                  Implemented webhook/callback handling and migrated
+                  authentication to JWT with cookie-based tokens for web
+                  clients.
+                </p>
+                <p class="project-stack">
+                  PhonePe · Razorpay · Axis Bank eNACH · Signzy · SignDesk · JWT
+                  · TLS
+                </p>
+              </div>
+            </article>
+            <article class="backend-project">
+              <div>
+                <p class="project-label">Billing workflows</p>
+                <h3>Billing &amp; Transaction Management</h3>
+              </div>
+              <div>
+                <p>
+                  Built invoicing, payments, ledger, reporting, subscriptions
+                  and notifications from scratch, including automated
+                  subscription renewals.
+                </p>
+                <p class="project-stack">Java · Spring Boot · PostgreSQL</p>
+              </div>
+            </article>
+            <article class="backend-project">
+              <div>
+                <p class="project-label">Developer tooling</p>
+                <h3>Java Agent Testing &amp; Observability</h3>
+              </div>
+              <div>
+                <p>
+                  Captured HTTP, SQL and service execution at runtime, with
+                  code/file coverage, automated unit-test generation and
+                  LLM-based failure analysis.
+                </p>
+                <p class="project-stack">
+                  Java Agent · Runtime tracing · Automated testing
+                </p>
+              </div>
+            </article>
+            <article class="backend-project open-source-project">
+              <div>
+                <p class="project-label">Personal open source</p>
+                <h3>
+                  tstudio-libraries
+                  <span class="project-version">v1.0.2</span>
+                </h3>
+              </div>
+              <div>
+                <p>
+                  Reusable Java utilities for backend development, published on
+                  Maven Central.
+                </p>
+                <div class="project-links">
+                  <a
+                    class="text-link"
+                    href="https://central.sonatype.com/artifact/ai.suvir/tstudio-libraries"
+                  >
+                    View on Maven Central
+                  </a>
+                  <a
+                    class="text-link"
+                    href="https://github.com/dileepkumar-pydi"
+                  >
+                    GitHub profile
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
         </section>
         <section
           class="section"

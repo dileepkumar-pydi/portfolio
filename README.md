@@ -21,7 +21,7 @@ Open [localhost:8000](http://localhost:8000).
 - `assets/icons/`: local technology icons from [Devicon v2.17.0](https://github.com/devicons/devicon/tree/v2.17.0), with its license included.
 - `sitemap.xml` and `robots.txt`: discovery metadata for the GitHub Pages URL.
 
-Professional work is summarized in the experience timeline. Only the personal open-source library has a public project link. Private source, endpoints and internal infrastructure are not published here.
+Professional work is summarized in the experience timeline. Professional projects have short technical summaries; only the personal open-source library has a public project link. Private source, endpoints and internal infrastructure are not published here. Maven Central is a text link.
 
 ## Included assets
 
@@ -64,4 +64,4 @@ The resume toolbar shows the editorial update date, November 2026. Update that n
 
 The `portfolio-reference` version takes layout inspiration from [Amrita Shrivastava's portfolio](https://amrxtaa.github.io/): a centered name-led hero, circular social links, light backgrounds, teal accents and spacious sections. All content, links and project details are Dileep's. Fonts remain local system fonts; no third-party styles, scripts or trackers are loaded.
 
-The home page intentionally leaves out metric dashboards, architecture diagrams and repeated calls to action. The complete resume and PDF remain available from the navigation. Earlier designs remain in Git history.
+The home page leaves out metric dashboards, architecture diagrams and repeated calls to action. Experience highlights ownership and outcomes, education keeps dates and grade together, and project summaries describe the backend work without long case studies. The complete resume and PDF remain available from the navigation. Earlier designs remain in Git history.
