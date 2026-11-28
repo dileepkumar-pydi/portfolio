@@ -79,3 +79,5 @@ The resume toolbar shows the editorial update date, November 2026. Update that n
 The `portfolio-reference` version takes layout inspiration from [Amrita Shrivastava's portfolio](https://amrxtaa.github.io/): a centered name-led hero, circular social links, light backgrounds, teal accents and spacious sections. All content, links and project details are Dileep's. Fonts remain local system fonts; no third-party styles, scripts or trackers are loaded.
 
 The home page leaves out metric dashboards, architecture diagrams and repeated calls to action. Experience highlights ownership and outcomes, education keeps dates and grade together, and project summaries describe the backend work without long case studies. The Resume navigation link opens the PDF directly in the same tab. The HTML resume remains available at `/resume/`. Earlier designs remain in Git history.
+
+Education uses a date badge beside its degree card. Projects use rounded cards with plain source links, and achievements use a two-column grid with category icons. The navigation also handles the page bottom so the last section stays highlighted even when it cannot scroll up to the header.

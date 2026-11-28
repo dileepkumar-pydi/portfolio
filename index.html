@@ -44,7 +44,7 @@
       content="Pydi Dileep Kumar — Java Backend Engineer">
     <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
     <script src="./theme.js?v=1"></script>
-    <link rel="stylesheet" href="styles.css?v=12">
+    <link rel="stylesheet" href="styles.css?v=13">
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -62,7 +62,7 @@
         "knowsLanguage": ["English", "Telugu", "Hindi"]
       }
     </script>
-    <script src="app.js?v=7" defer></script>
+    <script src="app.js?v=8" defer></script>
     <script src="motion.js?v=8" defer></script>
   </head>
   <body class="portfolio-page">
@@ -372,20 +372,15 @@
             <h2 id="education-heading">Education</h2>
           </div>
           <article class="education-entry">
-            <div>
-              <p class="dates">
-                <time datetime="2019-08">Aug 2019</time>
-                –
-                <time datetime="2022-05">May 2022</time>
-              </p>
+            <div class="education-period">
+              <p class="education-badge"><time datetime="2019-08">Aug 2019</time> – <time datetime="2022-05">May 2022</time></p>
+            </div>
+            <div class="education-card">
               <h3>B.Sc Computer Science</h3>
               <p class="organization">VNR Vignana Jyothi Institute of Arts and Sciences</p>
               <p class="detail">Hyderabad</p>
+              <p class="education-grade"><strong>9.04/10</strong> <span>Grade</span></p>
             </div>
-            <p class="education-grade">
-              <strong>9.04/10</strong>
-              <span>Grade</span>
-            </p>
           </article>
         </section>
         <section
@@ -447,8 +442,8 @@
             <h2 id="projects-heading">Projects</h2>
             <p>Backend systems I&#x27;ve built at work, and a Java library I publish independently.</p>
           </div>
+          <p class="project-context">Professional work at OnoArk India Private Limited · Source is private</p>
           <div class="project-list">
-            <p class="project-context">Professional work at OnoArk India Private Limited · Source is private</p>
             <article class="backend-project">
               <div>
                 <p class="project-label">Loan lifecycle</p>
@@ -523,14 +518,14 @@
           </div>
           <div class="achievement-grid">
             <article class="achievement-card">
-              <h3>Engineering Impact</h3>
+              <div class="achievement-heading"><span class="achievement-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5m0 14h16M8 15l4-5 4 2 4-7"/></svg></span><h3>Engineering Impact</h3></div>
               <ul>
                 <li>Saved ~₹1L/month by decommissioning a redundant PostgreSQL database, with zero data loss and ~2.5s lower API latency.</li>
                 <li>Reduced deployment overhead by ~40% by consolidating 3 applications and 10+ microservices.</li>
               </ul>
             </article>
             <article class="achievement-card">
-              <h3>Certifications</h3>
+              <div class="achievement-heading"><span class="achievement-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6m-6 4h6m-6 4h3"/></svg></span><h3>Certifications</h3></div>
               <ul>
                 <li>Core Java, J2EE, Frameworks &amp; SQL — JSpiders, 2022</li>
                 <li>Java Full Stack Development</li>
@@ -538,7 +533,7 @@
               </ul>
             </article>
             <article class="achievement-card">
-              <h3>Recognition</h3>
+              <div class="achievement-heading"><span class="achievement-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8v5a4 4 0 0 1-8 0V3Zm4 9v5m-4 4h8m-4-4v4M8 5H4v2a4 4 0 0 0 4 4m8-6h4v2a4 4 0 0 1-4 4"/></svg></span><h3>Recognition</h3></div>
               <ul>
                 <li>Star Performer of the Month — June 2025</li>
                 <li>Dashing Debut Award — May 2024</li>
