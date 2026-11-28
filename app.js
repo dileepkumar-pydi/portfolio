@@ -1,5 +1,5 @@
 const navigationLinks = Array.from(document.querySelectorAll("nav a"));
-const navigationSections = Array.from(document.querySelectorAll("#projects, #experience, #skills, #about, #contact"));
+const navigationSections = Array.from(document.querySelectorAll("#home, #projects, #experience, #skills, #about, #contact"));
 const header = document.querySelector(".header");
 let navigationFrame;
 

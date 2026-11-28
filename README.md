@@ -15,7 +15,7 @@ Open [localhost:8000](http://localhost:8000).
 ## Make changes
 
 - `index.html`: text, links, project diagrams and SEO metadata. Edit the visible content directly. Keep the Person JSON-LD and social metadata in sync with your details.
-- `styles.css`: dark palette, layout and responsive styles.
+- `styles.css`: light palette, teal accents, layout and responsive styles.
 - `app.js`: active navigation state.
 - `motion.js`: scroll reveals, animated impact counters and service topology effects. Reduced-motion preferences disable animations.
 - `assets/icons/`: local technology icons from [Devicon v2.17.0](https://github.com/devicons/devicon/tree/v2.17.0), with its license included.
@@ -59,3 +59,9 @@ Keep `robots.txt` in the repository for Pages to serve under `/portfolio/robots.
 Preview it at `/resume/` while serving the repository root. Navigation, downloads, the stylesheet and image paths are relative so the page also works under `/portfolio/resume/`. Navigation and asset paths are relative. The canonical uses the full public URL because Lighthouse requires an absolute canonical for its SEO check. OG asset paths remain relative as requested; some social preview clients may require an absolute OG image URL.
 
 The toolbar and portfolio buttons show the editorial update date, November 2026. Update that note when the resume changes. The PDF's phone number is not repeated in the HTML text version.
+
+## Visual direction
+
+The `portfolio-reference` version takes layout inspiration from [Amrita Shrivastava's portfolio](https://amrxtaa.github.io/): a centered name-led hero, circular social links, light backgrounds, teal accents and spacious sections. All content, links and project details are Dileep's. Fonts remain local system fonts; no third-party styles, scripts or trackers are loaded.
+
+The service topology animation is in About. Project case studies, resume downloads and the HTML resume remain available. The previous dark version is preserved in the existing branches.
