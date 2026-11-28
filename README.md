@@ -2,7 +2,7 @@
 
 My Java backend portfolio, hosted at [dileepkumar-pydi.github.io/portfolio](https://dileepkumar-pydi.github.io/portfolio/).
 
-Built with static HTML, CSS and vanilla JavaScript. No install or build step. All career details and project descriptions are in the HTML, so the page also works without JavaScript.
+Built with static HTML, CSS and vanilla JavaScript. No package install needed. Editable text lives in `content.json`; a small Python script writes the finished HTML, so visitors can read the page without JavaScript.
 
 ## Run locally
 
@@ -14,7 +14,20 @@ Open [localhost:8000](http://localhost:8000).
 
 ## Make changes
 
-- `index.html`: text, links and SEO metadata. Edit the visible content directly. Keep the Person JSON-LD and social metadata in sync with your details.
+Edit `content.json` to change the home page text and contact links. Fields are grouped by section in page order. Use `**bold text**` for emphasis; regular text is escaped safely.
+
+After editing, run:
+
+```sh
+python3 build.py
+```
+
+Refresh the local preview, then commit both `content.json` and the updated `index.html`. GitHub Pages serves that HTML directly; it needs no Python or browser-side content fetching.
+
+- `content.json`: home page copy, navigation labels, skill names and contact URLs.
+- `index.template.html`: page structure and SEO metadata. Edit this for layout changes; keep the Person JSON-LD and social metadata in sync with career updates.
+- `build.py`: renders the template using the content file with Python’s standard library.
+- `index.html`: generated home page; edit the content file or template, then regenerate.
 - `styles.css`: light palette, teal accents, layout and responsive styles.
 - `app.js`: active navigation state.
 - `theme.js`: sun/moon toggle and saved light/dark preference, shared with the HTML resume. Light is the default.

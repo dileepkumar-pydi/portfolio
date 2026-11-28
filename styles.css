@@ -194,3 +194,12 @@ summary { min-height: 46px; padding-block: 12px; cursor: pointer; }
 [data-theme="dark"] .technology img[src$="/github.svg"],
 [data-theme="dark"] .technology img[src$="/kafka.svg"] { filter: invert(1); }
 [data-theme="dark"] .technology img[src$="/mysql.svg"] { filter: brightness(1.6); }
+
+/* Keep the theme switch within reach without taking up navigation space. */
+.theme-toggle-floating { position: fixed; z-index: 10; top: 50%; right: max(10px, env(safe-area-inset-right)); transform: translateY(-50%); box-shadow: 0 3px 16px #00000018; border-color: var(--connector); }
+@media (max-width: 599px) {
+  .portfolio-page .section { padding-right: 62px; padding-left: 24px; }
+  .portfolio-page .hero { padding-inline: 62px; }
+  .portfolio-page .section-heading { margin-right: -38px; }
+  .resume-page > .page { padding-right: 62px; }
+}
