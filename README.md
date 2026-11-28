@@ -17,6 +17,7 @@ Open [localhost:8000](http://localhost:8000).
 - `index.html`: text, links and SEO metadata. Edit the visible content directly. Keep the Person JSON-LD and social metadata in sync with your details.
 - `styles.css`: light palette, teal accents, layout and responsive styles.
 - `app.js`: active navigation state.
+- `theme.js`: sun/moon toggle and saved light/dark preference, shared with the HTML resume. Light is the default.
 - `motion.js`: optional scroll reveals. Reduced-motion preferences disable animations.
 - `assets/icons/`: local technology icons from [Devicon v2.17.0](https://github.com/devicons/devicon/tree/v2.17.0), with its license included.
 - `sitemap.xml` and `robots.txt`: discovery metadata for the GitHub Pages URL.
