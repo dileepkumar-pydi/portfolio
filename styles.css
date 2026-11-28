@@ -58,7 +58,6 @@ h1 { margin-bottom: 20px; font-size: clamp(2.75rem, 6.2vw, 5.5rem); font-weight:
 .technology-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 26px; }
 .technology { display: flex; flex-direction: column; align-items: center; gap: 12px; width: 80px; color: var(--muted); font-size: 13px; }
 .technology img { width: 48px; height: 48px; object-fit: contain; }
-.skill-note { margin-top: 24px; color: var(--muted); font-size: 14px; }
 .timeline { max-width: 850px; margin-inline: auto; padding-left: 22px; border-left: 2px solid var(--connector); }
 .timeline-item { position: relative; padding: 8px 0 8px 12px; }
 .timeline-item + .timeline-item { margin-top: 36px; }
@@ -91,6 +90,7 @@ li::marker { color: var(--accent); }
 .languages { margin-top: 20px; color: var(--muted); font-size: 14px; }
 footer { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; padding-block: 28px; color: var(--muted); font-size: 13px; }
 .portfolio-page footer { align-items: center; padding: 24px; border-top: 1px solid var(--line); }
+.footer-credit { display: grid; gap: 4px; }
 .footer-links { display: flex; gap: 24px; }
 .footer-links a, .back-top { display: inline-flex; align-items: center; min-height: 44px; }
 .eyebrow { color: var(--accent); font: 12px/1.6 var(--mono); letter-spacing: .7px; text-transform: uppercase; }
