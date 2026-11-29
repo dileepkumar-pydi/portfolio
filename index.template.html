@@ -6,7 +6,7 @@
     <title>Pydi Dileep Kumar | Java Backend Engineer · 3+ Years</title>
     <meta
       name="description"
-      content="Java Backend Engineer with 3+ years at OnoArk: 100+ REST APIs, 15+ Spring Boot microservices, lending and payments. Open to Hyderabad, Bengaluru and remote.">
+      content="Java Backend Engineer with 3+ years at OnoArk: 100+ REST APIs, 15+ Spring Boot microservices, lending and payments.">
     <meta name="theme-color" content="#ffffff">
     <link
       rel="canonical"
@@ -17,7 +17,7 @@
       content="Pydi Dileep Kumar | Java Backend Engineer">
     <meta
       property="og:description"
-      content="3+ years. 100+ REST APIs and 15+ Spring Boot microservices. Lending, payments and Java observability. Open to work with 30-day notice.">
+      content="3+ years. 100+ REST APIs and 15+ Spring Boot microservices. Lending, payments and Java observability.">
     <meta
       property="og:url"
       content="https://dileepkumar-pydi.github.io/portfolio/">
@@ -35,7 +35,7 @@
       content="Pydi Dileep Kumar | Java Backend Engineer">
     <meta
       name="twitter:description"
-      content="3+ years building Java backend systems. Open to Hyderabad, Bengaluru and remote; 30-day notice.">
+      content="3+ years building Java backend systems with Spring Boot, PostgreSQL and AWS.">
     <meta
       name="twitter:image"
       content="https://dileepkumar-pydi.github.io/portfolio/assets/og-image.png">
@@ -44,7 +44,7 @@
       content="Pydi Dileep Kumar — Java Backend Engineer">
     <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
     <script src="./theme.js?v=1"></script>
-    <link rel="stylesheet" href="styles.css?v=14">
+    <link rel="stylesheet" href="styles.css?v=19">
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -62,7 +62,7 @@
         "knowsLanguage": ["English", "Telugu", "Hindi"]
       }
     </script>
-    <script src="app.js?v=8" defer></script>
+    <script src="app.js?v=10" defer></script>
     <script src="motion.js?v=8" defer></script>
   </head>
   <body class="portfolio-page">
@@ -162,7 +162,7 @@
             <p>{{about.intro}}</p>
             <p>{{about.work}}</p>
             <p>{{about.open_source}}</p>
-            <p class="availability-note">{{about.availability_note}}</p>
+
           </div>
         </section>
         <section class="section" id="skills" aria-labelledby="skills-heading">
@@ -373,6 +373,17 @@
           </div>
           <article class="education-entry">
             <div class="education-period">
+              <p class="education-badge"><time datetime="2025-11">{{education.msc_start}}</time> – Present</p>
+            </div>
+            <div class="education-card">
+              <h3>{{education.msc_degree}}</h3>
+              <p class="organization">{{education.msc_organization}}</p>
+              <p class="detail">{{education.msc_mode}}</p>
+              <p class="education-grade">{{education.msc_completion}}</p>
+            </div>
+          </article>
+          <article class="education-entry">
+            <div class="education-period">
               <p class="education-badge"><time datetime="2019-08">{{education.start}}</time> – <time datetime="2022-05">{{education.end}}</time></p>
             </div>
             <div class="education-card">
@@ -442,9 +453,14 @@
           <p class="project-context">{{projects.project_context}}</p>
           <div class="project-list">
             <article class="backend-project">
-              <div>
-                <p class="project-label">{{projects.project_label}}</p>
-                <h3>{{projects.title}}</h3>
+              <div class="project-heading">
+                <span class="project-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-6 9 6M4 10h16M6 10v8m6-8v8m6-8v8M3 21h18M4 18h16"/></svg>
+                </span>
+                <div>
+                  <p class="project-label">{{projects.project_label}}</p>
+                  <h3>{{projects.title}}</h3>
+                </div>
               </div>
               <div>
                 <p>{{projects.paragraph_2}}</p>
@@ -452,9 +468,14 @@
               </div>
             </article>
             <article class="backend-project">
-              <div>
-                <p class="project-label">{{projects.project_label_2}}</p>
-                <h3>{{projects.title_2}}</h3>
+              <div class="project-heading">
+                <span class="project-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18m-13 5h3"/></svg>
+                </span>
+                <div>
+                  <p class="project-label">{{projects.project_label_2}}</p>
+                  <h3>{{projects.title_2}}</h3>
+                </div>
               </div>
               <div>
                 <p>{{projects.paragraph_3}}</p>
@@ -462,9 +483,14 @@
               </div>
             </article>
             <article class="backend-project">
-              <div>
-                <p class="project-label">{{projects.project_label_3}}</p>
-                <h3>{{projects.title_3}}</h3>
+              <div class="project-heading">
+                <span class="project-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3Zm3 5h6m-6 4h6m-6 4h3"/></svg>
+                </span>
+                <div>
+                  <p class="project-label">{{projects.project_label_3}}</p>
+                  <h3>{{projects.title_3}}</h3>
+                </div>
               </div>
               <div>
                 <p>{{projects.paragraph_4}}</p>
@@ -472,9 +498,14 @@
               </div>
             </article>
             <article class="backend-project">
-              <div>
-                <p class="project-label">{{projects.project_label_4}}</p>
-                <h3>{{projects.title_4}}</h3>
+              <div class="project-heading">
+                <span class="project-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-7 4 14 3-7h4"/><circle cx="4" cy="4" r="1"/><circle cx="20" cy="20" r="1"/></svg>
+                </span>
+                <div>
+                  <p class="project-label">{{projects.project_label_4}}</p>
+                  <h3>{{projects.title_4}}</h3>
+                </div>
               </div>
               <div>
                 <p>{{projects.paragraph_5}}</p>
@@ -482,12 +513,17 @@
               </div>
             </article>
             <article class="backend-project open-source-project">
-              <div>
-                <p class="project-label">{{projects.project_label_5}}</p>
-                <h3>
-                  {{projects.library_name}}
-                  <span class="project-version">{{projects.project_version}}</span>
-                </h3>
+              <div class="project-heading">
+                <span class="project-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-13-2 20"/></svg>
+                </span>
+                <div>
+                  <p class="project-label">{{projects.project_label_5}}</p>
+                  <h3>
+                    {{projects.library_name}}
+                    <span class="project-version">{{projects.project_version}}</span>
+                  </h3>
+                </div>
               </div>
               <div>
                 <p>{{projects.paragraph_6}}</p>
@@ -541,10 +577,8 @@
         </section>
       </main>
       <footer id="contact">
-        <div class="footer-credit">
-          <p>{{footer.copyright}}</p>
-          <p>{{footer.made_with}} <span role="img" aria-label="love">{{footer.heart}}</span></p>
-        </div>
+        <p>{{footer.copyright}}</p>
+        <p class="footer-made-with">{{footer.made_with}} <span role="img" aria-label="love">{{footer.heart}}</span></p>
         <div class="footer-links">
           <a href="{{links.email}}">{{footer.email_label}}</a>
           <a href="{{links.linkedin}}">{{footer.linkedin_label}}</a>

@@ -1,6 +1,6 @@
 {
   "header": {
-    "brand": "DK",
+    "brand": "PDK",
     "home": "Home",
     "about": "About",
     "skills": "Skills",
@@ -16,14 +16,13 @@
   },
   "about": {
     "heading": "About Me",
-    "intro": "Hi, I'm Dileep, a Java Backend Engineer with 3+ years of experience. I work at OnoArk India Private Limited in Bengaluru, building backend services for lending, billing and payments.",
-    "work": "My work includes designing database schemas, developing Spring Boot microservices, integrating payment gateways and building event-driven workflows. I've also built Java Agent-based tools for runtime tracing, automated tests and failure analysis.",
-    "open_source": "I publish reusable Java utilities through my personal open-source library, tstudio-libraries. I enjoy making backend services easier to understand and maintain.",
-    "availability_note": "Open to Hyderabad, Bengaluru and remote roles · 30-day notice"
+    "intro": "Hi, I'm Dileep Kumar, a Java Backend Engineer with 3+ years of experience at OnoArk India Private Limited in Bengaluru. I build production backend systems for lending, billing and payments, including 100+ REST APIs across 15+ Spring Boot microservices.",
+    "work": "I design database schemas, build microservices, integrate payment gateways and create event-driven workflows with Kafka and AWS SQS/Lambda. I also built a Java Agent-based platform for runtime tracing, automated unit tests and LLM-based failure analysis, and I use GitHub Copilot and Codex to build faster.",
+    "open_source": "I publish reusable Java utilities on Maven Central through my personal open-source library, tstudio-libraries. I enjoy making backend services easier to understand, test and maintain, and I review code and help junior developers grow."
   },
   "skills": {
     "heading": "Skills",
-    "intro": "The languages, technologies and tools I use to build and maintain backend systems.",
+    "intro": "I build production backend systems and keep learning as I go, including AI-assisted development with GitHub Copilot and Codex. These are the languages, frameworks, tools and platforms I've worked with:F",
     "languages_heading": "Languages & Databases",
     "java": "Java",
     "python": "Python",
@@ -57,7 +56,12 @@
     "organization": "VNR Vignana Jyothi Institute of Arts and Sciences",
     "location": "Hyderabad",
     "grade": "9.04/10",
-    "grade_label": "Grade"
+    "grade_label": "Grade",
+    "msc_degree": "M.Sc Computer Science",
+    "msc_organization": "Acharya Nagarjuna University",
+    "msc_start": "Nov 2025",
+    "msc_mode": "Distance education · Currently pursuing",
+    "msc_completion": "Expected completion: November 2027"
   },
   "experience": {
     "heading": "Experience",
@@ -121,7 +125,7 @@
     "languages": "Languages: English, Telugu, Hindi"
   },
   "footer": {
-    "copyright": "© 2026 Pydi Dileep Kumar. All rights reserved.",
+    "copyright": "© 2026 Pydi Dileep Kumar.",
     "heart": "❤️",
     "email_label": "Email",
     "linkedin_label": "LinkedIn",

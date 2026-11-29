@@ -69,13 +69,12 @@ h1 { margin-bottom: 20px; font-size: clamp(2.75rem, 6vw, 5.25rem); font-weight: 
 .section-heading::after { content: ""; display: block; width: 54px; height: 3px; border-radius: 3px; background: linear-gradient(90deg, #74b8ab, var(--accent)); margin: 24px auto 0; }
 .about-copy { max-width: 850px; margin-inline: auto; color: var(--muted); font-size: 17px; line-height: 1.9; }
 .about-copy p + p { margin-top: 20px; }
-.availability-note { color: var(--accent); font-size: 14px; }
 .skill-groups { max-width: 900px; margin-inline: auto; }
 .skill-group { text-align: center; }
 .skill-group + .skill-group { margin-top: 48px; }
 .skill-group h3 { margin-bottom: 28px; font-size: 18px; }
 .technology-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 26px; }
-.technology { display: flex; flex-direction: column; align-items: center; gap: 12px; width: 80px; color: var(--muted); font-size: 13px; }
+.technology { display: flex; flex-direction: column; align-items: center; gap: 12px; width: 80px; padding: 12px 4px; border: 1px solid transparent; border-radius: 12px; color: var(--muted); font-size: 13px; }
 .technology img { width: 48px; height: 48px; object-fit: contain; }
 .timeline { display: grid; gap: 32px; }
 .timeline-item { display: grid; gap: 20px; min-width: 0; }
@@ -94,6 +93,8 @@ li::marker { color: var(--accent); }
 .project-list { display: grid; gap: 24px; max-width: 960px; margin-inline: auto; }
 .project-context { max-width: 960px; margin: 0 auto 28px; color: var(--muted); font-size: 14px; text-align: center; }
 .backend-project { display: flex; flex-direction: column; gap: 16px; min-width: 0; padding: 26px; border: 1px solid var(--line); border-radius: 16px; background: var(--paper); box-shadow: 0 2px 8px #00000003; }
+.project-heading { display: flex; align-items: center; gap: 14px; }
+.project-heading > div { min-width: 0; }
 .backend-project h3 { font-size: 20px; line-height: 1.4; }
 .backend-project > div > p:not(.project-label) { color: var(--muted); }
 .project-label { margin-bottom: 8px; color: var(--accent); font-size: 13px; }
@@ -107,13 +108,19 @@ li::marker { color: var(--accent); }
 .achievement-grid { display: grid; gap: 24px; max-width: 960px; margin-inline: auto; }
 .achievement-card { min-width: 0; padding: 28px; border: 1px solid var(--line); border-radius: 16px; background: var(--paper); box-shadow: 0 2px 8px #00000003; }
 .achievement-heading { display: flex; align-items: center; gap: 14px; margin-bottom: 20px; }
-.achievement-icon { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; width: 48px; height: 48px; border-radius: 12px; background: var(--accent-soft); color: var(--accent); }
-.achievement-icon svg { width: 25px; height: 25px; }
+.achievement-icon, .project-icon { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; width: 48px; height: 48px; border-radius: 12px; background: var(--accent-soft); color: var(--accent); }
+.achievement-icon svg, .project-icon svg { width: 25px; height: 25px; }
 .achievement-card h3 { font-size: 18px; line-height: 1.4; }
 .achievement-card li { font-size: 15px; }
 .languages { margin-top: 20px; color: var(--muted); font-size: 14px; }
 footer { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; padding-block: 28px; color: var(--muted); font-size: 13px; }
-.portfolio-page footer { align-items: center; padding: 24px; border-top: 1px solid var(--line); }
+.portfolio-page footer { display: grid; grid-template-columns: 1fr; text-align: center; align-items: center; padding: 24px; border-top: 1px solid var(--line); }
+.portfolio-page .footer-links { justify-content: center; }
+.footer-made-with { justify-self: center; }
+@media (min-width: 768px) {
+  .portfolio-page footer { grid-template-columns: 1fr auto 1fr; text-align: left; }
+  .portfolio-page .footer-links { justify-content: flex-end; }
+}
 .footer-credit { display: grid; gap: 4px; }
 .footer-links { display: flex; gap: 24px; }
 .footer-links a, .back-top { display: inline-flex; align-items: center; min-height: 44px; }
@@ -166,6 +173,7 @@ summary { min-height: 46px; padding-block: 12px; cursor: pointer; }
 
 .tool-label { margin: 28px 0 22px; color: var(--muted); font-size: 14px; font-weight: 500; }
 .education-entry { display: grid; gap: 20px; max-width: 900px; margin-inline: auto; }
+.education-entry + .education-entry { margin-top: 32px; }
 .education-period { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
 .education-badge { display: inline-block; padding: 7px 14px; border-radius: 24px; background: var(--accent); color: var(--on-accent); font-size: 13px; font-weight: 550; white-space: nowrap; }
 .education-card { min-width: 0; padding: 28px; border: 1px solid var(--line); border-radius: 14px; background: var(--paper); }
@@ -204,4 +212,18 @@ summary { min-height: 46px; padding-block: 12px; cursor: pointer; }
   .portfolio-page .hero { padding-inline: 62px; }
   .portfolio-page .section-heading { margin-right: -38px; }
   .resume-page > .page { padding-right: 62px; }
+}
+
+.highlightable-card { position: relative; cursor: pointer; }
+.card-highlight-toggle { position: absolute; width: 1px; height: 1px; padding: 0; border: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.highlightable-card:has(.card-highlight-toggle:focus-visible) { outline: 2px solid var(--accent); outline-offset: 4px; }
+.highlightable-card.is-highlighted { border-color: var(--accent); background: var(--accent-soft); box-shadow: inset 0 0 0 1px var(--accent); }
+
+/* The same soft teal feedback as the hero's social icons. */
+.highlightable-card:focus-within { border-color: var(--accent); background: var(--accent-soft); }
+@media (hover: hover) {
+  .highlightable-card:hover { border-color: var(--accent); background: var(--accent-soft); box-shadow: 0 5px 16px #197b7012; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .highlightable-card { transition: border-color 180ms, background-color 180ms, box-shadow 180ms; }
 }

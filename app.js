@@ -26,3 +26,31 @@ window.addEventListener("resize", scheduleNavigation);
 window.addEventListener("hashchange", scheduleNavigation);
 window.addEventListener("load", scheduleNavigation);
 updateNavigation();
+
+// A native button gives each card a keyboard-accessible highlight control.
+let highlightedCard;
+const cards = document.querySelectorAll(".backend-project, .achievement-card, .education-card, .role-card, .technology");
+for (const card of cards) {
+  const toggle = document.createElement("button");
+  toggle.type = "button";
+  toggle.className = "card-highlight-toggle";
+  toggle.textContent = `Highlight ${(card.querySelector("h3") || card.querySelector("span")).textContent.trim()}`;
+  toggle.setAttribute("aria-pressed", "false");
+  card.classList.add("highlightable-card");
+  card.append(toggle);
+
+  toggle.addEventListener("click", () => {
+    const selected = highlightedCard !== card;
+    if (highlightedCard) {
+      highlightedCard.classList.remove("is-highlighted");
+      highlightedCard.querySelector(".card-highlight-toggle").setAttribute("aria-pressed", "false");
+    }
+    highlightedCard = selected ? card : null;
+    card.classList.toggle("is-highlighted", selected);
+    toggle.setAttribute("aria-pressed", String(selected));
+  });
+  card.addEventListener("click", (event) => {
+    if (event.target.closest("a, button") || window.getSelection().toString()) return;
+    toggle.click();
+  });
+}
