@@ -44,7 +44,7 @@
       content="Pydi Dileep Kumar — Java Backend Engineer">
     <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
     <script src="./theme.js?v=1"></script>
-    <link rel="stylesheet" href="styles.css?v=13">
+    <link rel="stylesheet" href="styles.css?v=14">
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -392,43 +392,40 @@
             <h2 id="experience-heading">{{experience.heading}}</h2>
           </div>
           <div class="experience-history">
-            <div class="experience-company">
-              <h3>{{experience.company}}</h3>
-              <p>{{experience.location}}</p>
-            </div>
             <div class="timeline">
               <article class="timeline-item">
-                <div class="role-heading">
-                  <h4>{{experience.engineer_title}}</h4>
-                  <p class="dates">
-                    <time datetime="2024-03">{{experience.engineer_start}}</time>
-                    – Present
-                  </p>
+                <div class="role-period">
+                  <p class="role-badge"><time datetime="2024-03">{{experience.engineer_start}}</time> – Present</p>
                 </div>
-                <p class="role-focus">{{experience.engineer_focus}}</p>
-                <ul>
-                  <li>{{experience.bullet}}</li>
-                  <li>{{experience.bullet_2}}</li>
-                  <li>{{experience.bullet_3}}</li>
-                  <li>{{experience.bullet_4}}</li>
-                </ul>
-                <p class="role-stack">{{experience.engineer_stack}}</p>
+                <div class="role-card">
+                  <h3>{{experience.engineer_title}}</h3>
+                  <p class="organization">{{experience.company}}</p>
+                  <p class="detail">{{experience.location}}</p>
+                  <p class="role-focus">{{experience.engineer_focus}}</p>
+                  <ul>
+                    <li>{{experience.bullet}}</li>
+                    <li>{{experience.bullet_2}}</li>
+                    <li>{{experience.bullet_3}}</li>
+                    <li>{{experience.bullet_4}}</li>
+                  </ul>
+                  <p class="role-stack">{{experience.engineer_stack}}</p>
+                </div>
               </article>
               <article class="timeline-item">
-                <div class="role-heading">
-                  <h4>{{experience.intern_title}}</h4>
-                  <p class="dates">
-                    <time datetime="2023-07">{{experience.intern_start}}</time>
-                    –
-                    <time datetime="2024-02">{{experience.intern_end}}</time>
-                  </p>
+                <div class="role-period">
+                  <p class="role-badge"><time datetime="2023-07">{{experience.intern_start}}</time> – <time datetime="2024-02">{{experience.intern_end}}</time></p>
                 </div>
-                <p class="role-focus">{{experience.intern_focus}}</p>
-                <ul>
-                  <li>{{experience.bullet_5}}</li>
-                  <li>{{experience.bullet_6}}</li>
-                </ul>
-                <p class="role-stack">{{experience.intern_stack}}</p>
+                <div class="role-card">
+                  <h3>{{experience.intern_title}}</h3>
+                  <p class="organization">{{experience.company}}</p>
+                  <p class="detail">{{experience.location}}</p>
+                  <p class="role-focus">{{experience.intern_focus}}</p>
+                  <ul>
+                    <li>{{experience.bullet_5}}</li>
+                    <li>{{experience.bullet_6}}</li>
+                  </ul>
+                  <p class="role-stack">{{experience.intern_stack}}</p>
+                </div>
               </article>
             </div>
           </div>

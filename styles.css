@@ -77,10 +77,13 @@ h1 { margin-bottom: 20px; font-size: clamp(2.75rem, 6vw, 5.25rem); font-weight: 
 .technology-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 26px; }
 .technology { display: flex; flex-direction: column; align-items: center; gap: 12px; width: 80px; color: var(--muted); font-size: 13px; }
 .technology img { width: 48px; height: 48px; object-fit: contain; }
-.timeline { max-width: 850px; margin-inline: auto; padding-left: 22px; border-left: 2px solid var(--connector); }
-.timeline-item { position: relative; padding: 8px 0 8px 12px; }
-.timeline-item + .timeline-item { margin-top: 36px; }
-.timeline-item::before { content: ""; position: absolute; left: -30px; top: 14px; width: 10px; height: 10px; border: 2px solid var(--paper); border-radius: 50%; background: var(--accent); }
+.timeline { display: grid; gap: 32px; }
+.timeline-item { display: grid; gap: 20px; min-width: 0; }
+.role-period { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.role-badge { padding: 7px 14px; border-radius: 24px; background: var(--accent); color: var(--on-accent); font-size: 13px; font-weight: 550; white-space: nowrap; }
+.role-card { min-width: 0; padding: 28px; border: 1px solid var(--line); border-radius: 14px; background: var(--paper); }
+.role-card h3 { font-size: 20px; line-height: 1.4; }
+.role-card .organization { color: var(--accent); }
 .dates { margin-bottom: 10px; color: var(--accent); font-size: 14px; }
 .organization { margin-top: 8px; color: var(--muted); }
 .detail { margin-top: 4px; color: var(--muted); font-size: 14px; }
@@ -171,20 +174,13 @@ summary { min-height: 46px; padding-block: 12px; cursor: pointer; }
 .education-grade { margin-top: 20px; color: var(--muted); font-size: 14px; }
 .education-grade strong { color: var(--ink); font-weight: 600; }
 .experience-history { max-width: 900px; margin-inline: auto; }
-.experience-company { margin-bottom: 30px; }
-.experience-company h3 { font-size: 24px; }
-.experience-company > p { margin-top: 8px; color: var(--muted); font-size: 14px; }
-.role-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; }
-.role-heading h4 { margin: 0; font-size: 20px; font-weight: 600; line-height: 1.4; }
-.role-heading .dates { margin: 0; font-size: 13px; }
 .role-focus { margin-top: 8px; color: var(--muted); font-size: 14px; }
 .role-stack { margin-top: 18px; color: var(--accent); font-size: 13px; }
 .timeline strong { color: var(--ink); font-weight: 550; }
-.timeline-item:first-child::before { box-shadow: 0 0 0 4px var(--accent-soft); }
 @media (min-width: 600px) {
-  .education-entry { grid-template-columns: 190px minmax(0, 1fr); gap: 28px; }
-  .education-period { align-items: center; }
-  .education-period::after { content: ""; flex: 1; min-height: 40px; width: 1px; background: var(--connector); }
+  .education-entry, .timeline-item { grid-template-columns: 190px minmax(0, 1fr); gap: 28px; }
+  .education-period, .role-period { align-items: center; }
+  .education-period::after, .role-period::after { content: ""; flex: 1; min-height: 40px; width: 1px; background: var(--connector); }
 }
 @media (max-width: 599px) {
   .editor-tools { display: grid; grid-template-columns: repeat(2, 80px); }
