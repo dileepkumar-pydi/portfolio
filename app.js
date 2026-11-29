@@ -1,46 +1,56 @@
-const navigationLinks = Array.from(document.querySelectorAll("nav a"));
-const navigationSections = Array.from(document.querySelectorAll("#projects, #experience, #skills, #about, #contact"));
+const navigationLinks = [...document.querySelectorAll(".header nav a")];
+const sections = [...document.querySelectorAll("main > section[id]")];
 const header = document.querySelector(".header");
 let navigationFrame;
 
 function updateNavigation() {
-  const offset = header.offsetHeight + 80;
-  let current;
-  for (const section of navigationSections) {
-    if (section.getBoundingClientRect().top <= offset) current = section.id;
+  let current = "home";
+  for (const section of sections) {
+    if (section.getBoundingClientRect().top <= header.offsetHeight + 64) current = section.id;
   }
-  if (scrollY > 0 && scrollY + innerHeight >= document.documentElement.scrollHeight - 3) current = "contact";
-
+  // A short final section may never reach the header before scrolling stops.
+  const atBottom = window.scrollY > 0 &&
+    Math.ceil(window.scrollY + window.innerHeight) >= document.documentElement.scrollHeight - 2;
+  if (atBottom) current = sections[sections.length - 1].id;
   for (const link of navigationLinks) {
     if (link.hash === `#${current}`) link.setAttribute("aria-current", "location");
     else link.removeAttribute("aria-current");
   }
-  const distance = document.documentElement.scrollHeight - innerHeight;
-  document.documentElement.style.setProperty("--scroll-progress", distance > 0 ? Math.min(1, Math.max(0, scrollY / distance)) : 0);
   navigationFrame = null;
 }
-
 function scheduleNavigation() {
   if (!navigationFrame) navigationFrame = requestAnimationFrame(updateNavigation);
 }
-
 window.addEventListener("scroll", scheduleNavigation, { passive: true });
 window.addEventListener("resize", scheduleNavigation);
-document.querySelectorAll("details").forEach((details) => details.addEventListener("toggle", scheduleNavigation));
+window.addEventListener("hashchange", scheduleNavigation);
+window.addEventListener("load", scheduleNavigation);
 updateNavigation();
 
-// Email links remain available when clipboard access or JavaScript is unavailable.
-const copyEmail = document.querySelector(".copy-email");
-const emailAddress = document.querySelector(".email-address");
-const copyStatus = document.querySelector(".copy-status");
-if (navigator.clipboard?.writeText) {
-  copyEmail.hidden = false;
-  copyEmail.addEventListener("click", async () => {
-    try {
-      await navigator.clipboard.writeText(emailAddress.textContent.trim());
-      copyStatus.textContent = "Email copied.";
-    } catch {
-      copyStatus.textContent = "Could not copy. Select the email address above to copy it.";
+// A native button gives each card a keyboard-accessible highlight control.
+let highlightedCard;
+const cards = document.querySelectorAll(".backend-project, .achievement-card, .education-card, .role-card, .technology");
+for (const card of cards) {
+  const toggle = document.createElement("button");
+  toggle.type = "button";
+  toggle.className = "card-highlight-toggle";
+  toggle.textContent = `Highlight ${(card.querySelector("h3") || card.querySelector("span")).textContent.trim()}`;
+  toggle.setAttribute("aria-pressed", "false");
+  card.classList.add("highlightable-card");
+  card.append(toggle);
+
+  toggle.addEventListener("click", () => {
+    const selected = highlightedCard !== card;
+    if (highlightedCard) {
+      highlightedCard.classList.remove("is-highlighted");
+      highlightedCard.querySelector(".card-highlight-toggle").setAttribute("aria-pressed", "false");
     }
+    highlightedCard = selected ? card : null;
+    card.classList.toggle("is-highlighted", selected);
+    toggle.setAttribute("aria-pressed", String(selected));
+  });
+  card.addEventListener("click", (event) => {
+    if (event.target.closest("a, button") || window.getSelection().toString()) return;
+    toggle.click();
   });
 }
