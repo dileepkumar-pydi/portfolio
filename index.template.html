@@ -44,7 +44,7 @@
       content="Pydi Dileep Kumar — Java Backend Engineer">
     <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
     <script src="./theme.js?v=1"></script>
-    <link rel="stylesheet" href="styles.css?v=19">
+    <link rel="stylesheet" href="styles.css?v=20">
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -85,8 +85,14 @@
           <a href="#experience">{{header.experience}}</a>
           <a href="#projects">{{header.projects}}</a>
           <a href="#achievements">{{header.achievements}}</a>
-          <a class="nav-resume" href="{{links.resume}}">{{header.nav_resume}}</a>
         </nav>
+        <a class="nav-resume" href="{{links.resume}}">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9l-6-6Z"/>
+            <path d="M14 3v6h6M8 13h8m-8 4h5"/>
+          </svg>
+          {{header.nav_resume}}
+        </a>
       </header>
       <main id="main" tabindex="-1">
         <section class="hero" id="home" aria-labelledby="headline">
